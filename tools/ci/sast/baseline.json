@@ -1,0 +1,1265 @@
+{
+  "versi": 1,
+  "entri": [
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "edokter/conf/validator.js",
+      "fingerprint": "5a1e65c7aaf44e615ae59e9dfba92a5122323d9425f734f95d50438d64de942e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "edokter/conf/validator.js",
+      "fingerprint": "9e0638af9d20f3c8371c5d6b0d0a9db71cac5f6d541a03eb97df922e96810c05",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "edokter/js/jquery.js",
+      "fingerprint": "2a00a0fafa20ed55923a295481205a597d93f69447ab2b7fe864f1b100973c6f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "edokter/js/jquery.js",
+      "fingerprint": "75a0619a6f90d070d33cbc492aa9bfb54ce1a8a3b71dea3956ac7d76ec89f0ba",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "edokter/js/jquery.js",
+      "fingerprint": "9f246f434b494b02119085dfca07ed94762d675919e5875fc255b3b019134375",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "edokter/js/jquery.js",
+      "fingerprint": "1edd576a99cb328caca35efe3e5dea264a85442738250af5f8e4480a353e39c0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "edokter/js/jquery.js",
+      "fingerprint": "69e5b082edd614c6f94fde513654fadb0f18d71a6e6b431083b0ac00612e941c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "edokter/js/jquery.js",
+      "fingerprint": "889e002e981d7e6a1371277ed42b1d2b492856df9965fa06c10456ac4dd8498e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "edokter/js/pjax-standalone.js",
+      "fingerprint": "4b35794fb75d987fa009ced724cee62fa4a6200f0912b9182df5b7b8ec5e70a4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "edokter/js/pjax-standalone.js",
+      "fingerprint": "fc780969ab2e0480c370ddf081994007bfff675ece51f5cd6739ea01ab2d6df2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "edokter/js/pjax-standalone.js",
+      "fingerprint": "3c1fed8da75e26de720dd8eada41daf37000ea9b7fb36ba71043b7d66c244996",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "edokter/js/pjax-standalone.js",
+      "fingerprint": "55f12a15ac0725242a701fdeea13513a74e744325dc50d14b55e5d8888327dfc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "lokal.larang-eval",
+      "path": "edokter/js/pjax-standalone.js",
+      "fingerprint": "66c53d4985beb4b23f7253d4c4c59ae784dd6afde04bb1a4db126522296b1f69",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 317
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "eeksekutif/conf/validator.js",
+      "fingerprint": "9f9ffe0b3dee0f23a4a3fbb055549aac0fc833d3385dddda8bef91c5bfb7a4cd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "eeksekutif/conf/validator.js",
+      "fingerprint": "bcf6ac8b96303b479dba0ad79ad450b3578a178a7fc4cb3e7b4250371736f10f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "eeksekutif/js/jquery.js",
+      "fingerprint": "47e5cc8644b6fbaffc8020a8ecceabe434338225a6c72df1a2ac50805146abc4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "eeksekutif/js/jquery.js",
+      "fingerprint": "7a7a3350977c6a92705eb219e7b70738a39137d27a55d32ff2b44ccc0622149a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "eeksekutif/js/jquery.js",
+      "fingerprint": "f4b4075a850b37601e9c32c09667bf55b5a109a6ce587bb0fc1c0dca9e7a0a68",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "eeksekutif/js/jquery.js",
+      "fingerprint": "5ba8e90d5a9ea46bb1a62938e84eb33f69387c1c800c4cbfe07b1bb7047f84ca",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "eeksekutif/js/jquery.js",
+      "fingerprint": "6f4fa55581a4a30160d9359ef20d8f1d24d47332c2b70f08434e7f9eb0ef5474",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "eeksekutif/js/jquery.js",
+      "fingerprint": "9dd96b3a4a4fcbead5e97b2d9a693e94bdf98d9bc750d30bcff85f778f1df3bc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "eeksekutif/js/pjax-standalone.js",
+      "fingerprint": "8eab8d85de86090e6ff00ab41689467672910712ba2628c0ec2671b00a2af97c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "eeksekutif/js/pjax-standalone.js",
+      "fingerprint": "d836566bf5815a81ba8cee70352929330970b5e8848c17b4bed51b3b2d11b812",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "eeksekutif/js/pjax-standalone.js",
+      "fingerprint": "05b53340dc614cae98267e5aadfc3cd2a7563476f3a5994c91817d3535ef1f69",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "eeksekutif/js/pjax-standalone.js",
+      "fingerprint": "554bd4077d830ec0ac0059bc073601f359b02e0362a7ff2995764224ca827518",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "lokal.larang-eval",
+      "path": "eeksekutif/js/pjax-standalone.js",
+      "fingerprint": "64aae16061e417bf0096ce37d0fa1a43d1a400111f7cf02d196dc81713303d43",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 317
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "emcu/conf/validator.js",
+      "fingerprint": "fa9ac9ee76e84c1b659ece96875d7e0cb1c0168424a6c81e71a21b3c8bf43392",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "emcu/conf/validator.js",
+      "fingerprint": "bb3721e302be5e03ea37cc6e42e4f9cd93d27a5e43e47c8a46637d47ef391592",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "emcu/js/jquery.js",
+      "fingerprint": "3475083d5781d452ee07940881088d35792ee08cedf7bcb5265fb0685f9e77be",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "emcu/js/jquery.js",
+      "fingerprint": "7c0da138e31f7139a15a6941bbb791f6f3549a7d44f1b3621bd317ff339abd3b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "emcu/js/jquery.js",
+      "fingerprint": "b3dba6b8323740da122643ea2936ab915f3a1083663ce3783a33e975eaeae976",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "emcu/js/jquery.js",
+      "fingerprint": "7623f15b840f9190e42c52e7a07a9c0946ce2699ef60c2bae48e057680bd8197",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "emcu/js/jquery.js",
+      "fingerprint": "7f3047996c4f8eb16826086a03cf16ac8eb2bd35fed7093fe6c6d20a7604ed7a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "emcu/js/jquery.js",
+      "fingerprint": "d6b95fcc6b4f72f2148fe7da1d17773f1a9fea00343ede1e820eb9511bf606ce",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "emcu/js/pjax-standalone.js",
+      "fingerprint": "053bcbd351c0aafbbea1e32e76971995aa0975e30d39a2b8c50a56d82f167c0a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "emcu/js/pjax-standalone.js",
+      "fingerprint": "98f6745c21bb50e2e1f897dd8a33a8980ff20794c13393cf26b9bca53ac3b3a6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "emcu/js/pjax-standalone.js",
+      "fingerprint": "ab9b040c1ba6fbcfc9203341e2950d0296ae6257a3ef9f1517c4d93d67e5df89",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "emcu/js/pjax-standalone.js",
+      "fingerprint": "f66f0609a32fbeeea425eae5d4217f3e59241d0792e5da5037096b679ee863c5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "lokal.larang-eval",
+      "path": "emcu/js/pjax-standalone.js",
+      "fingerprint": "2cbb5a9a6095791ec86640ac5aaea315daf388a50dee43b9d0200f1806a82d35",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 317
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "epasien/conf/validator.js",
+      "fingerprint": "6972630345ecc2d64d8244673b79616bad2ad877a418dd40a596c34e7fed7692",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "epasien/conf/validator.js",
+      "fingerprint": "5fd1df1362bd4f7a86d6a5ca5a2acd9fdbaf1fcd107a427d3b06683ee86a3aec",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "epasien/js/jquery.js",
+      "fingerprint": "3e4431d2df41a50c242b893bd69e52728adff1af917d70e5493e23b99298d860",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "epasien/js/jquery.js",
+      "fingerprint": "7f2859d29b1df914c076486ce8876b2d15d22b837bcf8c1b41b2f0e92404fee4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "epasien/js/jquery.js",
+      "fingerprint": "d6cfea0a90fff5e99e3e8e14580cc6a1427d894e4863d55f0751bd511a7de286",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "epasien/js/jquery.js",
+      "fingerprint": "601969713a9c23c5d630664d11c50166f12bd4d156af8d3a82770e59db733526",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "epasien/js/jquery.js",
+      "fingerprint": "624b30c4010841681f0f4d5eb121d314fe4c085f5b63a24ca410a9bf147d2aad",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "epasien/js/jquery.js",
+      "fingerprint": "73e26334ca57d51a3d54148e28993bed388f0072ffcfa74bcd0a2d7c804d1a65",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "epasien/js/pjax-standalone.js",
+      "fingerprint": "763599b490342bde33004602aed08ce4286b7c56be653756b176920d5170d409",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "epasien/js/pjax-standalone.js",
+      "fingerprint": "f7963e87778cc3f6f4105fffa76ba2f991964673ff0f935e84a6474c439d0a1e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "epasien/js/pjax-standalone.js",
+      "fingerprint": "30ff3a6e6a78e2fd1aa25e7a8de8ea34fd79faade8117996dcc9e4a54fd44a90",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 284
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "epasien/js/pjax-standalone.js",
+      "fingerprint": "f25caad26350789ee05a779cafa57260dfef2276fe69a7bf7b4c32be2f54364a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "rule": "lokal.larang-eval",
+      "path": "epasien/js/pjax-standalone.js",
+      "fingerprint": "c12dd7b5ee3b97780f55dd7cf8d34dffa1c06191cca2846be219c0040bf0c186",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 317
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/js/jquery.js",
+      "fingerprint": "0be251f61be02bb0ead05d29459b1ceb9317809b4504abf06dc215456e9e0959",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/js/jquery.js",
+      "fingerprint": "4399ba574ae64f6118721f70ac1756759fbd06b7bdf1914790c2428d4d5333a6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/js/jquery.js",
+      "fingerprint": "c62983c714d3c99a9871bfd00896ac541c107ba88389628c530e86233d805a8e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/assets/js/jquery.js",
+      "fingerprint": "2302790a0bc7dcb0a6174fb704a68eb800d086098572a5dc67c0637d16a4e325",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/assets/js/jquery.js",
+      "fingerprint": "4f52afa0178d616d13555f004595738aa690765989cbe725c6a2ed064d50771a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/assets/js/jquery.js",
+      "fingerprint": "5fe063a11d553546491cd4aea6a08536e8beb8e9fc9cca570c75c0062a62c19c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/show_ads.js",
+      "fingerprint": "747109cfb21f920f6d3aec357e5549c855c3360acdb6955ac25f3a85c56ad069",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/show_ads.js",
+      "fingerprint": "e44e330c3b3dae9a1128ae98ac9ec05be0a0c9d857bf903c432f0c907dc3287b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/vendor/jquery/jquery.js",
+      "fingerprint": "2144fd1cddfc2cd16f4e909c44ef3d91aef24fc549b5e6229e72cbc6307ac397",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1287
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/vendor/jquery/jquery.js",
+      "fingerprint": "4a43fd34e93010a861b0be01cb061245fda35be922e80e2d49a3fe2028dbfb38",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 6007
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/assets/vendor/jquery/jquery.js",
+      "fingerprint": "61cac31d9100168ccc15f1b45757ed939701f2c04ee27b58dfaca590f0b908e9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 4796
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/assets/vendor/jquery/jquery.js",
+      "fingerprint": "7ee7e21dd3926f063f533422ce30937e2839eaf3c654ea21d6a792185b004334",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 4796
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/assets/vendor/jquery/jquery.js",
+      "fingerprint": "b0b9e40c8419e1165bf6924f5fda6383d6ed23ad51d64da7dea7b2d388e569ac",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1287
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/assets/vendor/jquery/jquery.js",
+      "fingerprint": "fa679370f6fe29bbd675b1eedb73d48cdf3e4a5b6f4581856b1686106a3217c5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 6007
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/berkasrawat/conf/validator.js",
+      "fingerprint": "1170f4886fc8b7b7bf126b58e2137b00d87f986cd8499ea2fc48f9b3e9f76c94",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/berkasrawat/conf/validator.js",
+      "fingerprint": "6229dd64b564e9337007c281f7467b17412bf93a61539df03ebf2c1482e45d98",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/billing/conf/validator.js",
+      "fingerprint": "bcdbbb459d7cda28d9dee1089cfc9f089cf55a10d8330d659158384495003696",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/billing/conf/validator.js",
+      "fingerprint": "a57c1cd288e7a68a791900e19674b1f30611c0415b46bc331d4aa8a33000f476",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/conf/validator.js",
+      "fingerprint": "a0f654b3fb6642774e5b634da9b52f3e3c3ac1485093c574d7c63324d7826092",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/conf/validator.js",
+      "fingerprint": "81398e55dc1e58c5ecbef30bd1c85a015580c3c739a6de9efc1c868682d91642",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/dokumenasuransi/conf/validator.js",
+      "fingerprint": "094f2885b3326314b793ef2999455a6ace0903f3309c110ea5056a76cdc74f08",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/dokumenasuransi/conf/validator.js",
+      "fingerprint": "43803bb16db88fc56ffa334086440590459c97b45ec37c08871291fb6f2e861e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/ebook/conf/validator.js",
+      "fingerprint": "055cc5aeed9779c4e7f3428ff5e1b039a88e4f855ceee2f99215972b3bb35064",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/ebook/conf/validator.js",
+      "fingerprint": "77cc9949815257b6b588b54a50d5992b2d849138183a252a25b17da955707950",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanecho/conf/validator.js",
+      "fingerprint": "512cdd9d7b73ab65026787949e4c71736bd6aad443b23b89969a4281f2521430",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanecho/conf/validator.js",
+      "fingerprint": "a995c2e217763a0cd030418c3137405c62eb57ef6f113480f54445496abb79f1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanechopediatrik/conf/validator.js",
+      "fingerprint": "e7d54bf191cece4db745087d312c6bd13d159a98003afe031a7e04f6e164d804",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanechopediatrik/conf/validator.js",
+      "fingerprint": "74438fda4a81de4f647f3c1ae5835fa95a2a23942366f5e8f0aea5347b4c8ec7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanekg/conf/validator.js",
+      "fingerprint": "91aec253e3d710c890389f15f0623d3a2a8652bbff72d74effaac26d56b41264",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanekg/conf/validator.js",
+      "fingerprint": "9830eca871123eeb0f9d851e2939020a0106a8382ec1e717df9dac7cf83446ac",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanendoskopifaringlaring/conf/validator.js",
+      "fingerprint": "fa5003f28700574125e8a1d4322de6f7191974ca94287b14eae1570e38680175",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanendoskopifaringlaring/conf/validator.js",
+      "fingerprint": "cbb19722372a82470ff7cc97513f10eb549ccf70e8c084b0dcfe51ef5f7c004a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanendoskopihidung/conf/validator.js",
+      "fingerprint": "29440e34a34b51f840de249489ffd4fbd7732e082bfaac8c92f3f5be73a2ec45",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanendoskopihidung/conf/validator.js",
+      "fingerprint": "20815d36d459949e89dfd7aebe804cc0cb3a2ce658efc8528a4a35979bea3f72",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanendoskopitelinga/conf/validator.js",
+      "fingerprint": "c9d1ef35868edd80d58e80b4e344fb14a4de9bc86b34d5fb4cc6ee2e9bbe178e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanendoskopitelinga/conf/validator.js",
+      "fingerprint": "1134213bcb46325d285bbc402369dc5c1ef22e66808f5bb9f19734510e495dec",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanoct/conf/validator.js",
+      "fingerprint": "7f5e20395efebd884fae585add5503b56e7317c414ce3e3f68a58bb43b925351",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanoct/conf/validator.js",
+      "fingerprint": "c1a2542107d0b1745ff97ccf7c21814a9722092e77f74b3ce284daae3535cca5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanslitlamp/conf/validator.js",
+      "fingerprint": "c39bb870fab7e9c80cf994850cfa982b92a57d43011b54cbab836f5e953f04f8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanslitlamp/conf/validator.js",
+      "fingerprint": "3a622c19d437bf3f8569ad2db5741d81ec097d326da02c614274ca1a75056979",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaantreadmill/conf/validator.js",
+      "fingerprint": "c69893d0f61eca04a28ee654b069c330764cbd26078f43fcf57bcb7e0d5a1a3c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaantreadmill/conf/validator.js",
+      "fingerprint": "11336914f9beb11766b514fc50a9682c613d63035e4780103453cb4277420f08",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanusg/conf/validator.js",
+      "fingerprint": "ef81885a5cde9dba940e4d40fedb1c6a2468980de990d8bf6f2b8e23e38f9fbe",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanusg/conf/validator.js",
+      "fingerprint": "3bd7f7cc582607f50a35a1e5a08dc424df81384b88a08ea3fb616537e4cb4998",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanusgabdomen/conf/validator.js",
+      "fingerprint": "0348303295937b08288add1410c326ee302712a6c7529b27612f7a4635d5e3a1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanusgabdomen/conf/validator.js",
+      "fingerprint": "c8a92d673f166f6065c8826863f99a8ef0113727ef68405dcdc76bfe0ad2a6b7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanusggynecologi/conf/validator.js",
+      "fingerprint": "20c2660b8893ce889dd3aa7e7a3d8b0c768adb87b9f5c627c6cd00ddfdd1137d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanusggynecologi/conf/validator.js",
+      "fingerprint": "37653bb79debc4c5cc36f8c3b80f1c3a4710bb20217d888cee2e13aec8d62294",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanusgneonatus/conf/validator.js",
+      "fingerprint": "56c19d8dc86c59cb2f6dd20e3cdb348f613904ac23edf75968069e1049a8976d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanusgneonatus/conf/validator.js",
+      "fingerprint": "9492a49b479c0f1df871d2731fd7739e87868b6c3ca6ad10ccb72d24da8f853a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/hasilpemeriksaanusgurologi/conf/validator.js",
+      "fingerprint": "bffbd81caf0d94b982a0a911edc82dfc4d2cf6975665a5907df290a44ac3e2fd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/hasilpemeriksaanusgurologi/conf/validator.js",
+      "fingerprint": "b454f53bb2e6fcfd43be4ed839b1e9163fe058bb5356ff47c399850f2cd57809",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/inacbg/conf/validator.js",
+      "fingerprint": "79a0337e2f752d307ab6804c84b41e0e6b1af6b7baea1dc473d378becb914218",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/inacbg/conf/validator.js",
+      "fingerprint": "6ec0795fe63aafca7d77908cde94733552631dab58edce1f5d866a2b7b1cf428",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/inventaris/conf/validator.js",
+      "fingerprint": "a95fd1eb7e068fb9e552fcad7067a556da1d2a799c4ad9c8063232ff0a1cf6d8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/inventaris/conf/validator.js",
+      "fingerprint": "b30f92bc2be3872b46a00f0ab02abc936f82c84ba6b29be34085c0a3ceefafd4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/labpa/conf/validator.js",
+      "fingerprint": "f0546784d018257951f77db14a1d441d554bf715468cbd2efe2d81156d7aa8ec",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/labpa/conf/validator.js",
+      "fingerprint": "2cb644d3e891cbb9f22780324dbb1f2c82c67121fc94994b50618aa28e1e43cd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/layanankedokteranfisikrehabilitasi/conf/validator.js",
+      "fingerprint": "0deb4472b06889bcce2cf8ce3bd8ae562705265e706a2a26455c9eaf237da2fa",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/layanankedokteranfisikrehabilitasi/conf/validator.js",
+      "fingerprint": "6132ccae40db155d3d66bd1f1216a24760aa56d6e58387d073dc382e431cebf0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/layananprogramkfr/conf/validator.js",
+      "fingerprint": "1a3ee7fe7277349bb98a40fdb6d7fc12a0ff57f105f7faf1bfd0455e79265d01",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/layananprogramkfr/conf/validator.js",
+      "fingerprint": "36e7eaa6e958e37940a34ea88e8494236a022b5a8f610177cc5964c007b65517",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/medrec/conf/validator.js",
+      "fingerprint": "1ed4ee68d37b1fc7678d8cf71dc49ac405e37484aedbf077a729dd136ac9e349",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/medrec/conf/validator.js",
+      "fingerprint": "bc1500e220615d1a479e702e225f9de1d1c6532c14167eb9e56da51a6c586083",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/monitoringberkas/conf/validator.js",
+      "fingerprint": "db798ddca2f218c9797213bddad7b55347c33e94f0203da273a00bc958063840",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/monitoringberkas/conf/validator.js",
+      "fingerprint": "92d97c725505eb552686202bbceb7462dc35bdc7683b771790883f36150b367a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pelaksanaanedukasi/conf/validator.js",
+      "fingerprint": "a15e493ce32c417ae430920368cb8ba226f4615c71a74d0ea6523ab31e6b8897",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pelaksanaanedukasi/conf/validator.js",
+      "fingerprint": "a2921e15db9ee55a440073e980902c4f63d89526035f818637f3cae60742cba8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penagihanpiutang/conf/validator.js",
+      "fingerprint": "c550297b931fd87f6b23004d35743162872afcf1d7a3a3be7ea646aaac233626",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penagihanpiutang/conf/validator.js",
+      "fingerprint": "b16e66ff3458d7db5151812785ed123da2141be1376e1977bf77cea34e7741a4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penerimaanapotek/conf/validator.js",
+      "fingerprint": "6a89f08a20d763bf7afb6ae25e317f03207ef2d0e55582df61b227a16eebb796",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penerimaanapotek/conf/validator.js",
+      "fingerprint": "c426a85bcfadb248be05dbce728cd6cfd60a5dfaedd5f6330dc3c41df954fd0c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penerimaanaset/conf/validator.js",
+      "fingerprint": "0ff1af40dfccc48e36525a0db263bd1a6eb12c27b44918cacc037234c47108ac",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penerimaanaset/conf/validator.js",
+      "fingerprint": "89d66d1af69d96eb5a45246f905d3c84dce341e087f3aae37e32770e4132ad93",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penerimaandapur/conf/validator.js",
+      "fingerprint": "a7bff947e2e26e42c1b18d38c9d9ebbffcef53fdd1dea0fd5d80162389663763",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penerimaandapur/conf/validator.js",
+      "fingerprint": "e541c1b55c1abc4977bcb6de2cba81ee96ce8d07fa030e50cfdddf2e935a70c3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penerimaanlogistik/conf/validator.js",
+      "fingerprint": "f09564426493c1fc679f30f059abef49f2abffb53f0bcb8a45ffb5fa2164bc55",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penerimaanlogistik/conf/validator.js",
+      "fingerprint": "c37d0d0e014532f37db1f6a83602c23219a5d385b3248dbf4fc924f7d5dafc9e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pengajuancutiperawatan/conf/validator.js",
+      "fingerprint": "16ad5c96890cf09068eb1342177197ff681809e94195c5fef65e6a87aca0166d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pengajuancutiperawatan/conf/validator.js",
+      "fingerprint": "b1d8a772ca727506f3515b7ce5a3318d9878516e0aace729ba1f241789d9d79b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penggajian/conf/validator.js",
+      "fingerprint": "cfeacbc4190569511adb28ee0abc9e3eeffdd136a0e2d01fd61ad5c7466c3093",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penggajian/conf/validator.js",
+      "fingerprint": "e51cec8de32f478474f6f3d253efd907340def6846fcf08789416a1e6d74654a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pengkajianrestrain/conf/validator.js",
+      "fingerprint": "51c8d43f49e4968b4c5fd99e1e2249297931ce01eede5149f32fc7c9e85c5174",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pengkajianrestrain/conf/validator.js",
+      "fingerprint": "87939f6175483c0e6a870237acc41fd874ca9af226dc1a316fa7520fbc5650ed",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penolakananjuranmedis/conf/validator.js",
+      "fingerprint": "bb7a78a6bbfee394db56d1e52c24fa2ed220f8db7cd01d1ae65a249faad052ce",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penolakananjuranmedis/conf/validator.js",
+      "fingerprint": "a5632d886d40abc8e1d593348f597f97be4f1320784bdf34e4f68e042e9ad225",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penolakanresusitasi/conf/validator.js",
+      "fingerprint": "0042a34004c24ec3a0db0d45fb21d8a378c8d2b4d8722da3896afba23d3412a1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penolakanresusitasi/conf/validator.js",
+      "fingerprint": "372bc8b9a11a0154919eabb17a30c26a24863d5c7a3690ec25687795a77ae5e0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penundaanpelayanan/conf/validator.js",
+      "fingerprint": "25bf5b71444772bf5861d896574aa18eb0b2ad0772e25b0da1fbf6506518b0ef",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penundaanpelayanan/conf/validator.js",
+      "fingerprint": "f4452e90d29d21bf429465561f192b9cc07de2729893dfec0d246589226012b7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/penyerahanresep/conf/validator.js",
+      "fingerprint": "fc60e6f462b70998ac819322a7a8baa88d381c719eb27830394a438414461c74",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/penyerahanresep/conf/validator.js",
+      "fingerprint": "38243c36bc0eacd4c0b36b028ae4549068e13149beed8e5fe5b898622e8d79cc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/perencanaanpemulangan/conf/validator.js",
+      "fingerprint": "8d3502e8bc2ff01174ec6757edd90c67682cf3936e96d581ee72b1e46aec2248",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/perencanaanpemulangan/conf/validator.js",
+      "fingerprint": "f9b7533868e542e066c39f1f2ccc46a197db93a4dc4f219a31539e04e46244ca",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/perlindungankekerasan/conf/validator.js",
+      "fingerprint": "38f4300ecc8d14875966550502c52f5f80843d3d18ffe08e991e4a8010476dab",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/perlindungankekerasan/conf/validator.js",
+      "fingerprint": "7b49588ab24945fc6ebe4c395858f969e8c1cb2239a3ebf49715f04ba2556366",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/permintaanbinrohtal/conf/validator.js",
+      "fingerprint": "6bc87852b7e66e873d4e5d697c35b0f59955555ec58fb8f5b7dd095eca6c2668",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/permintaanbinrohtal/conf/validator.js",
+      "fingerprint": "36adbb45211ea418fb3c5e71359f51b9b9b63271ba1a536ebca1ca1e5efd2878",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/permohonanprivasi/conf/validator.js",
+      "fingerprint": "72f9c941c0599bb580ad1698f8c0ae93d1bba7f92b77dd6b4be5332e34510767",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/permohonanprivasi/conf/validator.js",
+      "fingerprint": "dbc2562e88b0397568b165e42015c52950d876088631dfc196e2c776451aa16a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pernyataanmemilihdpjp/conf/validator.js",
+      "fingerprint": "c2ebdeb5e9adc0d1bd190f110f69943aee43e150abf6868ec4739c404a79a2cf",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pernyataanmemilihdpjp/conf/validator.js",
+      "fingerprint": "eff0e0a53ee455f575de842e29271832b43338b978280ef466159b1ca9a76e2a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pernyataanmenerimabarang/conf/validator.js",
+      "fingerprint": "5050452bd4f89bceef8091b86379daa204946c39a6e9f4f2db747a579de6d0da",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pernyataanmenerimabarang/conf/validator.js",
+      "fingerprint": "8335bf16f4ca9c1362b6b9c6f356af816df7196606702dedefdbcad132ef1d64",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pernyataanumum/conf/validator.js",
+      "fingerprint": "ddeb7a450d99f8faeef5253a016820d1689b2560cfa0f58b1879796f13542317",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pernyataanumum/conf/validator.js",
+      "fingerprint": "20d5d456ec31c923867cf115db23b30a155522e3875e932e51cd5ec8c7fcb206",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/persetujuanpemeriksaanhiv/conf/validator.js",
+      "fingerprint": "d0aee034019b77d6ce0013918bccd8777cd109a70b845c628381269c8e2c6850",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/persetujuanpemeriksaanhiv/conf/validator.js",
+      "fingerprint": "1335e6673bc27d3f8d486ae84a3f128500c47d98e119a64dbaaa2795bde0fd8b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/persetujuanrawatinap/conf/validator.js",
+      "fingerprint": "f54a6248f0216ffdc360b1c566028b2253660379390ee0bc7e92b9641f73ebb2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/persetujuanrawatinap/conf/validator.js",
+      "fingerprint": "1eb01c5e5fb4810693ba1ef1e61b5440d3ae5c1b847c3236a225cde82f16747a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/persetujuantindakan/conf/validator.js",
+      "fingerprint": "ed21f26b7db861dc5f9a5bd3c3227972e3e7a54e7940a4954ab4cad9bcb0761d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/persetujuantindakan/conf/validator.js",
+      "fingerprint": "85b53e0a7dfbc52796c0b5d2759db4fa20be4742e546b1b0dbfe2e582e43baf2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/persetujuantransferruang/conf/validator.js",
+      "fingerprint": "f2e6bf34da92c4cbc2bb582cfb957255d65e69aab8526ee949446beb84b4eecc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/persetujuantransferruang/conf/validator.js",
+      "fingerprint": "90cc4bcdb12dfc96a47295a1918ba6a7da272e6555b7c4a9b64a5eb06e25b43b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/persetujuanumum/conf/validator.js",
+      "fingerprint": "3fa73bd895e525cda1911a051e4f2e59c48e27a6750b9025896402768f631d38",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/persetujuanumum/conf/validator.js",
+      "fingerprint": "57875479aa79930d80a1da195134ea1648dbb23e4a9f78209214781c65ac468d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/photopasien/conf/validator.js",
+      "fingerprint": "2f3f38a852d428c1f648f043def7e2e97e52d5d054b518d08d3d47023fb0fe13",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/photopasien/conf/validator.js",
+      "fingerprint": "1aa4c1cea778b074092d787b7f6328bc8632806a0022c57053d4396815b11b46",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/presensi/conf/validator.js",
+      "fingerprint": "66790bdc19cb3d86b4d0e7318328888396004f64046baae53f89260aed42c534",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/presensi/conf/validator.js",
+      "fingerprint": "085fe893a3be4d97ab5936f7c7c4f9098ace4c1f241b71205868b1291c74de99",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/pulangaps/conf/validator.js",
+      "fingerprint": "99e44c82f5d7d1ab37ea50928228e6c57bcbdcc20ae000b6e36a504d1add4b56",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/pulangaps/conf/validator.js",
+      "fingerprint": "b163befd7209c677501faebf3cf4a3337c6cb3e86b34525d5ac47cf263970843",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/radiologi/conf/validator.js",
+      "fingerprint": "761149e7a9bb6cb1613db47aafdae8dd35a2f9e5e821c8d2154c2498f3dacac5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/radiologi/conf/validator.js",
+      "fingerprint": "c2000da8c972b89c6a14b817f42ff8a365018956f25d085c3f46b47b6ab5a7d1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/secondopinion/conf/validator.js",
+      "fingerprint": "8b2bfdcc83304ca6119e229a915044ca915464d1ffd769763878007028286690",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/secondopinion/conf/validator.js",
+      "fingerprint": "0ef497e9e3e3a170511cc349db52cacee3238188368885b9e69e8997aaa7dfea",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-document-method",
+      "path": "webapps/surat/conf/validator.js",
+      "fingerprint": "3787f24aa503093062ccf9c5b52f19f7c8129b71dec245abc1e92fd83918daf1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    },
+    {
+      "rule": "javascript.browser.security.insecure-innerhtml",
+      "path": "webapps/surat/conf/validator.js",
+      "fingerprint": "6701ad874421a15fd8013c9fadd7210c050b92b01fe094b0cefe9d142fd5bb3a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 33
+    }
+  ]
+}
