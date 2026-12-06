@@ -1,0 +1,4 @@
+{
+  "versi": 1,
+  "exclude": ["plugins", "phpqrcode"]
+}
