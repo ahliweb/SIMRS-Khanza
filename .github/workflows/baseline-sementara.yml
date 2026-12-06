@@ -1,0 +1,28 @@
+name: baseline-sementara
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.5
+      - run: bun tools/ci/l1/pasang-alat-l1.ts pasang semua
+      - run: bun tools/ci/l1/pasang-bandit-phpstan.ts pasang phpstan
+      - name: baseline
+        run: |
+          set -uo pipefail
+          php --version | head -1
+          bun tools/ci/sast/opengrep-scan.ts baseline --buat --exclude plugins --exclude phpqrcode; echo "sast rc=$?"
+          bun tools/ci/l1/jalankan-l1.ts baseline --buat; echo "l1 rc=$?"
+          ls -la tools/ci/sast/baseline.json tools/ci/l1/baseline-l1.json || true
+          for f in tools/ci/sast/baseline.json tools/ci/l1/baseline-l1.json; do
+            [ -f "$f" ] && echo "BEGIN-$f" && gzip -9c "$f" | base64 -w 200 && echo "END-$f"
+          done
